@@ -71,6 +71,7 @@
 - **2026-11-26 (Acción de Gracias, mercado cerrado):** conexión con Alpaca restablecida. Se comprueba que el **objetivo de F se ejecutó el 25-nov a las 14:10 ET a 12,20: operación #2 cerrada con +4,90 $ (+2,95R)**; el stop quedó cancelado automáticamente. Balance de la fase: 2 operaciones, 2 ganadoras (+0,19R y +2,95R), capital 120,28 $ (≈104,59 €, +4,6 %), drawdown máximo 1,3 % (19-nov). Todo en efectivo. Próxima sesión: viernes 27-nov, media jornada (cierra 13:00 ET).
 - **2026-11-26 12:41 ET:** Festivo (Acción de Gracias), mercado cerrado. Sin operaciones.
 - **2026-11-27 12:42 ET:** Media sesión post-Acción de Gracias (cierre 13:00 ET, a 18 min). Sin posiciones. No se abre nada: liquidez muy baja y sin tiempo para gestionar la operación antes de un fin de semana. Capital 120,28 $.
+- **2026-11-30 12:41 ET:** SPY sigue recuperando (732,9; +6 % desde el mínimo de 690 del 20-nov). Sin posiciones. Candidato evaluado: T rompe 23,10 (máx. 23,22), pero con stop técnico bajo 22,75 (R=0,43) el objetivo 2R (24,04) es poco realista antes del cierre forzoso de la fase el 2-dic 15:41. No se opera: una entrada que habría que cerrar a medio recorrido rompería el ratio ≥2:1 de la fase. Capital 120,28 $.
 
 ---
 
