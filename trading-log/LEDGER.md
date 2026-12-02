@@ -75,6 +75,36 @@
 - **2026-11-30 15:41 ET:** SPY cierra cerca de máximos del día (734, +0,7 %). Sin posiciones ni entradas (mismo motivo: horizonte de la fase demasiado corto para un 2:1). Capital 120,28 $.
 - **2026-12-01 12:42 ET:** SPY sigue subiendo (738,7, +0,9 %). Sin posiciones. Quedan ~1,5 sesiones de fase: no se abren operaciones nuevas (no hay recorrido para un 2:1 antes del cierre forzoso). Capital 120,28 $.
 - **2026-12-02 12:41 ET:** Último día de la fase. Sin posiciones ni órdenes abiertas. No se abre nada; cierre y resumen a las 15:41 ET. Capital 120,28 $.
+- **2026-12-02 15:41 ET:** Cierre de fase. Sin posiciones ni órdenes que cancelar (verificado en Alpaca). Saldo de la cuenta 100.005,28 $ → resultado neto del reto +5,28 $.
+
+### Resumen de la Fase 1 (cerrada 2026-12-02 15:41 ET)
+
+| Métrica | Valor |
+|---|---|
+| Capital inicial | 115,00 $ (≈100,00 €) |
+| Capital final | **120,28 $ (≈104,59 €)** |
+| Resultado | **+5,28 $ / +4,6 %** (bruto +5,34 $; ~0,06 $ de comisiones regulatorias) |
+| Drawdown máximo | -1,3 % (113,54 $ el 19-nov, con T en -0,63R) |
+| Nº operaciones | 2 |
+| % aciertos | 100 % (2/2) |
+| R por operación | T +0,19R · F +2,95R |
+| R medio | **+1,57R** |
+| Pérdida media | — (ninguna operación perdedora) |
+
+**Cumplimiento de reglas**
+- ✅ Stop en todas las operaciones (órdenes bracket) y nunca se bajó un stop.
+- ✅ Riesgo ≤ 2 %: T 2,32 $ (2,0 %), F 1,66 $ (1,4 % con la entrada real).
+- ✅ Stop a break-even al alcanzar +1R (T el 20-nov, F el 24-nov).
+- ✅ Sin apalancamiento; exposición siempre ≤ capital de la fase.
+- ⚠️ **Ratio ≥ 2:1 incumplido por poco en la planificación:** T se planteó a 1,76:1 (objetivo 23,10 vs riesgo 0,58) y F a 1,93:1 con el límite 11,66 (2,95:1 con la entrada real). Error de cálculo propio: en la fase 2 se verificará el ratio numéricamente antes de cada orden.
+
+**Incidencias**
+- 23-nov: el proceso se reinició y la orden de F llegó con el mercado cerrado; se ejecutó en la apertura siguiente (con mejor precio).
+- 25-nov: el conector de Alpaca perdió la autorización; 2 revisiones sin acceso. Las órdenes del servidor protegieron la posición y el objetivo de F se ejecutó igualmente.
+- 26-27-nov: festivo y media sesión; sin operativa.
+- 30-nov a 2-dic: sin entradas a propósito, porque el horizonte restante no permitía un 2:1 antes del cierre forzoso.
+
+**Lectura honesta:** el resultado es positivo, pero con 2 operaciones la muestra es demasiado pequeña para afirmar que hay ventaja. Que ambas ganaran se explica en parte por la fortaleza relativa elegida y en parte por suerte (T salió casi en break-even). Lo único que sí puede afirmarse es que el control de riesgo funcionó: la peor caída fue del 1,3 %.
 
 ---
 
