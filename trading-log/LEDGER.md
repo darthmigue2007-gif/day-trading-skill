@@ -116,13 +116,13 @@ Capital inicial: **115,00 $** (≈100 €). Riesgo máx. por operación: 5 % = 5
 
 | # | Fecha (ET) | Símbolo | Lado | Cant. | Entrada | Stop | Objetivo | Salida | P/L $ | Estado | Motivo |
 |---|-----------|---------|------|------:|--------:|-----:|---------:|-------:|------:|--------|--------|
-| 1 | 2026-12-03 14:40 (orden) | TQQQ | Long | 2 | lím. 54,05 | 51,50 | 59,20 | — | — | Enviada | Momentum: TQQQ rebota de 39,59 (25-nov) a 54 (+36 %) con mínimos crecientes; hoy defendió 51,57 y cotiza en máximos del día. SPY 739,5 cerca de máximos de diciembre. Stop bajo el mínimo del día. Riesgo 2×2,55 = **5,10 $ (4,4 %)**; beneficio 2×5,15 = 10,30 $ → **ratio 2,02:1** ✔. Exposición 108,10 $ ≤ capital ✔ |
+| 1 | 2026-12-03 14:40 | TQQQ | Long | 2 | 53,36 | 51,50 | 59,20 | — | — | Abierta (con la entrada real: riesgo 3,72 $ = 3,2 %, ratio 3,14:1) | Momentum: TQQQ rebota de 39,59 (25-nov) a 54 (+36 %) con mínimos crecientes; hoy defendió 51,57 y cotiza en máximos del día. SPY 739,5 cerca de máximos de diciembre. Stop bajo el mínimo del día. Riesgo 2×2,55 = **5,10 $ (4,4 %)**; beneficio 2×5,15 = 10,30 $ → **ratio 2,02:1** ✔. Exposición 108,10 $ ≤ capital ✔ |
 
 ### Estado del capital
 
 | Fecha | Efectivo $ | Valor posiciones $ | Total $ | Total € (aprox.) | Notas |
 |-------|-----------:|-------------------:|--------:|-----------------:|-------|
-| 2026-12-03 | 115,00 | 0,00 | 115,00 | 100,00 | Inicio de fase; orden TQQQ enviada |
+| 2026-12-03 | 8,28 | 106,75 | 115,03 | 100,03 | TQQQ ejecutada a 53,36 |
 
 ### Diario
 - **2026-12-03 12:41 ET:** Inicio de fase 2. Candidatos revisados: TQQQ, SOXL, SPXL (precio > capital), TNA. SOXL descartado por volatilidad extrema (rango diario 10-30 %: un stop técnico superaría el 5 %). TNA sin impulso claro. Elegido TQQQ. **Incidencia:** el proceso se reinició durante la revisión y la orden llegó a Alpaca a las 14:40 ET (unas 2 h tarde); el límite 54,05 protege de pagar más caro si el precio subió entretanto. Se verificará la ejecución a las 15:41 ET.
