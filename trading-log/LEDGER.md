@@ -123,9 +123,11 @@ Capital inicial: **115,00 $** (≈100 €). Riesgo máx. por operación: 5 % = 5
 | Fecha | Efectivo $ | Valor posiciones $ | Total $ | Total € (aprox.) | Notas |
 |-------|-----------:|-------------------:|--------:|-----------------:|-------|
 | 2026-12-03 | 8,28 | 106,75 | 115,03 | 100,03 | TQQQ ejecutada a 53,36 |
+| 2026-12-03 15:41 | 8,28 | 107,25 | 115,53 | 100,46 | TQQQ 53,63 (+0,53 $) |
 
 ### Diario
 - **2026-12-03 12:41 ET:** Inicio de fase 2. Candidatos revisados: TQQQ, SOXL, SPXL (precio > capital), TNA. SOXL descartado por volatilidad extrema (rango diario 10-30 %: un stop técnico superaría el 5 %). TNA sin impulso claro. Elegido TQQQ. **Incidencia:** el proceso se reinició durante la revisión y la orden llegó a Alpaca a las 14:40 ET (unas 2 h tarde); el límite 54,05 protege de pagar más caro si el precio subió entretanto. Se verificará la ejecución a las 15:41 ET.
+- **2026-12-03 15:41 ET:** TQQQ ejecutada a 53,36 (riesgo real 3,72 $, 1R = 1,86 $/acc.; +1R en 55,22). Cotiza 53,63 (+0,53 $). Stop 51,50 y objetivo 59,20 activos. Sin nuevas entradas (efectivo libre 8,28 $).
 
 ---
 
