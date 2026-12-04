@@ -116,7 +116,7 @@ Capital inicial: **115,00 $** (≈100 €). Riesgo máx. por operación: 5 % = 5
 
 | # | Fecha (ET) | Símbolo | Lado | Cant. | Entrada | Stop | Objetivo | Salida | P/L $ | Estado | Motivo |
 |---|-----------|---------|------|------:|--------:|-----:|---------:|-------:|------:|--------|--------|
-| 1 | 2026-12-03 14:40 | TQQQ | Long | 2 | 53,36 | 51,50 | 59,20 | — | — | Abierta (con la entrada real: riesgo 3,72 $ = 3,2 %, ratio 3,14:1) | Momentum: TQQQ rebota de 39,59 (25-nov) a 54 (+36 %) con mínimos crecientes; hoy defendió 51,57 y cotiza en máximos del día. SPY 739,5 cerca de máximos de diciembre. Stop bajo el mínimo del día. Riesgo 2×2,55 = **5,10 $ (4,4 %)**; beneficio 2×5,15 = 10,30 $ → **ratio 2,02:1** ✔. Exposición 108,10 $ ≤ capital ✔ |
+| 1 | 2026-12-03 14:40 | TQQQ | Long | 2 | 53,36 | 51,50 | 59,20 | 51,51 (04-dic 09:32, stop) | **-3,70** (-0,99R) | Cerrada | Riesgo real 3,72 $ (3,2 %), ratio planificado 3,14:1 | Momentum: TQQQ rebota de 39,59 (25-nov) a 54 (+36 %) con mínimos crecientes; hoy defendió 51,57 y cotiza en máximos del día. SPY 739,5 cerca de máximos de diciembre. Stop bajo el mínimo del día. Riesgo 2×2,55 = **5,10 $ (4,4 %)**; beneficio 2×5,15 = 10,30 $ → **ratio 2,02:1** ✔. Exposición 108,10 $ ≤ capital ✔ |
 
 ### Estado del capital
 
@@ -124,10 +124,12 @@ Capital inicial: **115,00 $** (≈100 €). Riesgo máx. por operación: 5 % = 5
 |-------|-----------:|-------------------:|--------:|-----------------:|-------|
 | 2026-12-03 | 8,28 | 106,75 | 115,03 | 100,03 | TQQQ ejecutada a 53,36 |
 | 2026-12-03 15:41 | 8,28 | 107,25 | 115,53 | 100,46 | TQQQ 53,63 (+0,53 $) |
+| 2026-12-04 12:41 | 111,30 | 0,00 | 111,30 | 96,78 | TQQQ cerrada por stop (-3,70 $) |
 
 ### Diario
 - **2026-12-03 12:41 ET:** Inicio de fase 2. Candidatos revisados: TQQQ, SOXL, SPXL (precio > capital), TNA. SOXL descartado por volatilidad extrema (rango diario 10-30 %: un stop técnico superaría el 5 %). TNA sin impulso claro. Elegido TQQQ. **Incidencia:** el proceso se reinició durante la revisión y la orden llegó a Alpaca a las 14:40 ET (unas 2 h tarde); el límite 54,05 protege de pagar más caro si el precio subió entretanto. Se verificará la ejecución a las 15:41 ET.
 - **2026-12-03 15:41 ET:** TQQQ ejecutada a 53,36 (riesgo real 3,72 $, 1R = 1,86 $/acc.; +1R en 55,22). Cotiza 53,63 (+0,53 $). Stop 51,50 y objetivo 59,20 activos. Sin nuevas entradas (efectivo libre 8,28 $).
+- **2026-12-04 12:41 ET:** TQQQ abrió con hueco a 50,88 (por debajo del stop) y el stop se ejecutó a las 09:32 a 51,51 (el simulador lo llenó cerca del nivel; en real habría sido peor, ~50,9). **Operación #1: -3,70 $ (-0,99R).** El Nasdaq cae (TQQQ 49,7, -7,4 %; SPY 729,3, -1,3 %): el rebote de noviembre pierde fuerza. Capital 111,30 $ (-3,2 %). No se entra: con el mercado girando a la baja no hay setup alcista claro y las reglas no permiten cortos.
 
 ---
 
