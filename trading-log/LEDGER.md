@@ -130,6 +130,7 @@ Capital inicial: **115,00 $** (≈100 €). Riesgo máx. por operación: 5 % = 5
 - **2026-12-03 12:41 ET:** Inicio de fase 2. Candidatos revisados: TQQQ, SOXL, SPXL (precio > capital), TNA. SOXL descartado por volatilidad extrema (rango diario 10-30 %: un stop técnico superaría el 5 %). TNA sin impulso claro. Elegido TQQQ. **Incidencia:** el proceso se reinició durante la revisión y la orden llegó a Alpaca a las 14:40 ET (unas 2 h tarde); el límite 54,05 protege de pagar más caro si el precio subió entretanto. Se verificará la ejecución a las 15:41 ET.
 - **2026-12-03 15:41 ET:** TQQQ ejecutada a 53,36 (riesgo real 3,72 $, 1R = 1,86 $/acc.; +1R en 55,22). Cotiza 53,63 (+0,53 $). Stop 51,50 y objetivo 59,20 activos. Sin nuevas entradas (efectivo libre 8,28 $).
 - **2026-12-04 12:41 ET:** TQQQ abrió con hueco a 50,88 (por debajo del stop) y el stop se ejecutó a las 09:32 a 51,51 (el simulador lo llenó cerca del nivel; en real habría sido peor, ~50,9). **Operación #1: -3,70 $ (-0,99R).** El Nasdaq cae (TQQQ 49,7, -7,4 %; SPY 729,3, -1,3 %): el rebote de noviembre pierde fuerza. Capital 111,30 $ (-3,2 %). No se entra: con el mercado girando a la baja no hay setup alcista claro y las reglas no permiten cortos.
+- **2026-12-04 15:41 ET:** SPY cierra la semana cerca de mínimos del día (727,6, -1,5 %); TQQQ 49,3. Sin posiciones. No se compra el fin de semana con el mercado bajista intradía. Capital 111,30 $.
 
 ---
 
